@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade 10 Learning Hub (DepEd K-12)</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 10px;
+        }
+        nav button {
+            margin: 5px;
+            padding: 10px;
+            border: none;
+            background: #1abc9c;
+            color: white;
+            cursor: pointer;
+        }
+        section {
+            display: none;
+            padding: 20px;
+            background: white;
+            margin: 10px;
+            border-radius: 10px;
+        }
+        section.active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>📘 Grade 10 Learning Hub</h1>
+    <p>Based on DepEd Philippines K–12 Curriculum</p>
+</header>
+
+<nav>
+    <button onclick="show('english')">English</button>
+    <button onclick="show('filipino')">Filipino</button>
+    <button onclick="show('math')">Math</button>
+    <button onclick="show('science')">Science</button>
+    <button onclick="show('ap')">Araling Panlipunan</button>
+    <button onclick="show('esp')">EsP</button>
+    <button onclick="show('mapeh')">MAPEH</button>
+    <button onclick="show('tle')">TLE</button>
+</nav>
+
+<!-- ENGLISH -->
+<section id="english" class="active">
+<h2>📖 English</h2>
+<p><b>Topic:</b> World Literature</p>
+<p><b>Notes:</b></p>
+<ul>
+<li>Focus on literary texts from around the world</li>
+<li>Analyze themes, tone, and symbolism</li>
+<li>Improve reading comprehension and writing skills</li>
+</ul>
+<p><b>Example:</b> Analyze a short story and identify its theme.</p>
+</section>
+
+<!-- FILIPINO -->
+<section id="filipino">
+<h2>📖 Filipino</h2>
+<p><b>Paksa:</b> Panitikang Pandaigdig</p>
+<ul>
+<li>Pagsusuri ng akda mula sa iba't ibang bansa</li>
+<li>Paggamit ng wika sa pagpapahayag</li>
+<li>Pagsulat ng sanaysay</li>
+</ul>
+</section>
+
+<!-- MATH -->
+<section id="math">
+<h2>📐 Mathematics</h2>
+<p><b>Topic:</b> Statistics & Probability</p>
+<ul>
+<li>Mean, Median, Mode</li>
+<li>Probability</li>
+<li>Data interpretation</li>
+</ul>
+<p><b>Formula:</b> Mean = Sum ÷ Number of values</p>
+</section>
+
+<!-- SCIENCE -->
+<section id="science">
+<h2>🔬 Science</h2>
+<p><b>Topics:</b></p>
+<ul>
+<li>Earth and Space</li>
+<li>Force, Motion, Energy</li>
+<li>Living Things</li>
+<li>Matter</li>
+</ul>
+<p><b>Example:</b> Study Newton’s Laws of Motion</p>
+</section>
+
+<!-- AP -->
+<section id="ap">
+<h2>🌏 Araling Panlipunan</h2>
+<p><b>Topic:</b> Contemporary Issues</p>
+<ul>
+<li>Human Rights</li>
+<li>Globalization</li>
+<li>Climate Change</li>
+</ul>
+</section>
+
+<!-- ESP -->
+<section id="esp">
+<h2>💖 Edukasyon sa Pagpapakatao</h2>
+<ul>
+<li>Values formation</li>
+<li>Moral decision making</li>
+<li>Respect and responsibility</li>
+</ul>
+</section>
+
+<!-- MAPEH -->
+<section id="mapeh">
+<h2>🎵 MAPEH</h2>
+<ul>
+<li><b>Music:</b> Contemporary Philippine Music</li>
+<li><b>Arts:</b> Modern Art</li>
+<li><b>PE:</b> Dance and Fitness</li>
+<li><b>Health:</b> Mental Health Awareness</li>
+</ul>
+</section>
+
+<!-- TLE -->
+<section id="tle">
+<h2>💻 TLE</h2>
+<ul>
+<li>ICT (Computer Systems)</li>
+<li>Cookery</li>
+<li>Agri-Fishery</li>
+<li>Entrepreneurship</li>
+</ul>
+</section>
+
+<script>
+function show(subject) {
+    let sections = document.querySelectorAll("section");
+    sections.forEach(sec => sec.classList.remove("active"));
+    document.getElementById(subject).classList.add("active");
+}
+</script>
+
+</body>
+  </html>
